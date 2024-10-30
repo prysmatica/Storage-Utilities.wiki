@@ -1,4 +1,4 @@
-# All commands and what they do
+# All Commands and What They do
 
 `./itemset [name]`
 
@@ -6,10 +6,10 @@ This is a command that will load a structure of an item set you specify.
 Here’s a list of all item set names
 * casual 
 
-for smaller systems/mid game systems
+For smaller systems/mid game systems
 * TMC 
 
-for more advanced systems this set is a combination of all the major Bedrock TMC SMP’s items
+For more advanced systems this set is a combination of all the major Bedrock TMC SMP’s items
 * bulk 
 
 27 boxes of each item from the most common items found across several SMP servers including HermitCraft, Amelix, HiveTech, Advanced Automation and Truly Bedrock and hopefully more in the future
