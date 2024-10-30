@@ -1,1 +1,0 @@
-**Storage Utilities** is a [**Canopy**](https://github.com/ForestOfLight/Canopy/wiki) extension aimed to improve the processes of designing and testing storage related systems.
