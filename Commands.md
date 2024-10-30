@@ -9,7 +9,7 @@ Here’s a list of all item set names
 for smaller systems/mid game systems
 * TMC 
 
-for more advanced systems this set is a combination of all the major Bedrock TMC SMP’ a items
+for more advanced systems this set is a combination of all the major Bedrock TMC SMP’s items
 * bulk 
 
 27 boxes of each item from the most common items found across several SMP servers including HermitCraft, Amelix, HiveTech, Advanced Automation and Truly Bedrock and hopefully more in the future
