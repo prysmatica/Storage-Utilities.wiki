@@ -19,10 +19,6 @@ Once again this is a collection of all nonstackable items we found across SMPs a
 * Split 
 
 2,000+ boxes of a single item type from 1 item all the way to 1278 items 
-* mixed 
-
-All of the above mixed into one item set 
-**CAUTION** this has a lot of boxes and therefore isn’t recommended to use on lower end devices
 
 If you would like to help us expand these sets we would appreciate a WDL of your World or a structure file of all your items in chests. You can send them to our discord!
 
